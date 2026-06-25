@@ -1,1 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodHub</title>
+    <link rel="stylesheet" href="food.css">
+    </head>
+<body>
+<header>
+    <nav>
+        <h2>🍔 FoodHub</h2>
 
+        <input type="text" id="search" placeholder="Search food...">
+
+        <button id="themeBtn">🌙</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Delicious Food Delivered Fast</h1>
+    <p>Explore the best meals from around the world.</p>
+</section>
+
+<section class="filters">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="burger">Burger</button>
+    <button class="filter-btn" data-category="pizza">Pizza</button>
+    <button class="filter-btn" data-category="dessert">Dessert</button>
+</section>
+
+<section class="food-container" id="foodContainer"></section>
+
+<script src="food.js"></script>
+
+</body>
+</html>
